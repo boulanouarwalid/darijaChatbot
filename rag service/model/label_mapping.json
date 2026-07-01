@@ -1,0 +1,32 @@
+{
+  "label2id": {
+    "account_management": 0,
+    "book_appointment": 1,
+    "cancellation": 2,
+    "check_order": 3,
+    "check_promo": 4,
+    "complaint": 5,
+    "feedback": 6,
+    "other": 7,
+    "payment_issue": 8,
+    "product_info": 9,
+    "return_item": 10,
+    "shipping_info": 11,
+    "technical_support": 12
+  },
+  "id2label": {
+    "0": "account_management",
+    "1": "book_appointment",
+    "2": "cancellation",
+    "3": "check_order",
+    "4": "check_promo",
+    "5": "complaint",
+    "6": "feedback",
+    "7": "other",
+    "8": "payment_issue",
+    "9": "product_info",
+    "10": "return_item",
+    "11": "shipping_info",
+    "12": "technical_support"
+  }
+}
